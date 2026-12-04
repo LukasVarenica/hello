@@ -1,0 +1,13 @@
+PRVI PUT
+git init
+git remote add origin https....
+git add .
+git commit -m "neka poruka"
+(ovdje bi te mogao pitati tko si, pa izvrti
+one dvije komande git config global....)
+git push origin main
+
+KASNIJE, NAKON SVAKE PROMJENE
+git add .
+git commit -m "promijenio sam ovo, dodao ono"
+git push origin main  
